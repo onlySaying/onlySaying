@@ -60,6 +60,4 @@
 
 ## 연락
 
-<!-- 공개해도 되는 이메일이나 블로그 주소를 적으세요. -->
-- Email: 
-- Blog: 
+- Blog: [blog.naver.com/cs960207](https://blog.naver.com/cs960207)
