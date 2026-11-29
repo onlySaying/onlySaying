@@ -62,3 +62,4 @@
 
 - Email: c960612@gmail.com
 - Blog: [blog.naver.com/cs960207](https://blog.naver.com/cs960207)
+- YouTube: [@dotc-h6s](https://www.youtube.com/@dotc-h6s)
