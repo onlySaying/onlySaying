@@ -60,4 +60,5 @@
 
 ## 연락
 
+- Email: c960612@gmail.com
 - Blog: [blog.naver.com/cs960207](https://blog.naver.com/cs960207)
