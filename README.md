@@ -1,0 +1,64 @@
+# 안녕하세요, onlySaying입니다
+
+게임 클라이언트(Unreal C++, Unity C#)와 웹(React, Spring)을 거쳐,
+지금은 **게임과 AI 에이전트가 만나는 지점**을 공부하고 있습니다.
+
+<br>
+
+## 기술 스택
+
+**게임**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+
+**웹**
+
+![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**그 밖에**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+<br>
+
+## 지금 하고 있는 것
+
+- **Unreal Engine 부트캠프**: C++ 게임플레이 프로그래밍, 플러그인 제작, 팀 프로젝트
+- **AI 에이전트 직접 만들기**: C#/.NET으로 Tool 호출, MCP, Permission을 갖춘 에이전트 서버를 처음부터 구현 중 (공개 예정)
+
+<br>
+
+## 프로젝트
+
+| 프로젝트 | 설명 | 기술 |
+|---|---|---|
+| [Unreal 최종 팀 프로젝트](https://github.com/onlySaying/8th-Team12-Final-Project) | Unreal 부트캠프 최종 팀 프로젝트 | Unreal, C++ |
+| [GetNFood](https://github.com/onlySaying/GetNFood) | 마감 상품 할인 판매 앱 · 4인 팀 · 2024.04 ~ 2024.05 | Web |
+| [DroneMlAgent](https://github.com/onlySaying/DroneMlAgent) | Unity ML-Agents로 드론 에이전트 학습 | Unity, C#, ML-Agents |
+| [psStudy](https://github.com/onlySaying/psStudy) | 백준 · 삼성 기출 문제 풀이 300여 개 | C++ |
+
+<br>
+
+## 공부해 온 길
+
+| 시기 | 분야 |
+|---|---|
+| 2023 | Unity C# 게임 개발 (2D · 3D 게임, 경로 탐색, ML-Agents) |
+| 2023 | Java 기초 미션 (숫자 야구, 자동차 경주, 로또) |
+| 2024 | 웹 개발 (Java, Spring, React) · C++ 알고리즘 · 웹 팀 프로젝트 |
+| 2026 | Unreal Engine C++ 부트캠프 |
+
+<br>
+
+## 연락
+
+<!-- 공개해도 되는 이메일이나 블로그 주소를 적으세요. -->
+- Email: 
+- Blog: 
