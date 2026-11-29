@@ -42,9 +42,6 @@
 | **[미열 (Febricula)](https://github.com/onlySaying/8th-Team12-Final-Project)** | 비주얼 노벨 + 육성 시뮬레이션 · 팀 프로젝트 · 게임플레이 프로그래밍, C++ 코드 기여율 약 80%<br>데이터 기반 대화 시스템, MassEntity 군중 최적화(애니메이션 비용 −73%), 미니게임 프레임워크, Shipping 패키징 · [하이라이트 영상](https://youtu.be/h2udxPp443g) | Unreal 5.8, C++ |
 | **[THE LAST DROP](https://github.com/onlySaying/8th-Team6-CH4-Project)** | 3 vs 1 비대칭 생존 멀티플레이 · 5인 팀<br>킬러 · 운반 · 케이지 시스템을 서버 권위 기반 상태 전이(RPC, Replication)로 구현 · [플레이 영상](https://www.youtube.com/watch?v=x58mv0OopYU) | Unreal 5.5, C++ |
 | [GetNFood](https://github.com/onlySaying/GetNFood) | 마감 상품 할인 판매 앱 · 4인 팀 · 2024.04 ~ 2024.05<br>백엔드: 사용자 · 가게 · 지도 API, 공공데이터 연동 · 프론트: 카카오 지도 연동 | Spring Boot, JPA, MySQL, React |
-| [DroneMlAgent](https://github.com/onlySaying/DroneMlAgent) | Unity ML-Agents로 드론 에이전트 학습 | Unity, C#, ML-Agents |
-| [psStudy](https://github.com/onlySaying/psStudy) | 백준 · 삼성 기출 문제 풀이 300여 개 | C++ |
-
 <br>
 
 ## 공부해 온 길
