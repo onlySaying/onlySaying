@@ -44,17 +44,6 @@
 | [GetNFood](https://github.com/onlySaying/GetNFood) | 마감 상품 할인 판매 앱 · 4인 팀 · 2024.04 ~ 2024.05<br>백엔드: 사용자 · 가게 · 지도 API, 공공데이터 연동 · 프론트: 카카오 지도 연동 | Spring Boot, JPA, MySQL, React |
 <br>
 
-## 공부해 온 길
-
-| 시기 | 분야 |
-|---|---|
-| 2023 | Unity C# 게임 개발 (2D · 3D 게임, 경로 탐색, ML-Agents) |
-| 2023 | Java 기초 미션 (숫자 야구, 자동차 경주, 로또) |
-| 2024 | 웹 개발 (Java, Spring, React) · C++ 알고리즘 · 웹 팀 프로젝트 |
-| 2026 | Unreal Engine C++ 부트캠프 |
-
-<br>
-
 ## 연락
 
 - Email: c960612@gmail.com
