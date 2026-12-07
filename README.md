@@ -28,12 +28,6 @@
 
 <br>
 
-## 지금 하고 있는 것
-
-- **[AI 에이전트 직접 만들기](https://github.com/onlySaying/MyAgent)**: C#/.NET으로 Tool 호출, MCP, Permission을 갖춘 에이전트 서버를 처음부터 구현 중
-
-<br>
-
 ## 프로젝트
 
 | 프로젝트 | 설명 | 기술 |
